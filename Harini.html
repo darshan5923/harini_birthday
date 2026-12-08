@@ -1,0 +1,920 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Thangoo ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --pink: #ed6b98;
+    --dark: #713c59;
+    --light: #fff4f8;
+    --text: #533b49;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg,#fff4f7,#f9eafa,#fff0f5);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+button, a {
+    font-family: inherit;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 92%;
+    max-width: 1050px;
+    padding: 14px 24px;
+    border-radius: 40px;
+    background: rgba(255,255,255,.85);
+    backdrop-filter: blur(15px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    box-shadow: 0 5px 25px #d78da522;
+}
+
+.logo {
+    font-family: 'Playfair Display',serif;
+    color: var(--pink);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    margin-left: 18px;
+    font-size: 13px;
+}
+
+/* COMMON */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+section {
+    padding: 100px 0;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.heading span {
+    color: var(--pink);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.heading h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: clamp(32px,5vw,50px);
+    color: var(--dark);
+    margin: 12px 0;
+}
+
+.heading p {
+    color: #977d8c;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 40px;
+    background: linear-gradient(135deg,#ed6b98,#b65e9b);
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 10px 25px #e879a344;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.hero-card {
+    width: 100%;
+    max-width: 850px;
+    padding: 65px 30px;
+    border-radius: 35px;
+    background: #ffffffbd;
+    border: 1px solid white;
+    box-shadow: 0 20px 70px #d88ba522;
+    backdrop-filter: blur(15px);
+}
+
+.tag {
+    display: inline-block;
+    padding: 9px 20px;
+    background: #ffe6ef;
+    color: var(--pink);
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display',serif;
+    font-size: clamp(43px,8vw,78px);
+    color: var(--dark);
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.hero h1 em {
+    color: var(--pink);
+}
+
+.hero p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.9;
+    color: #967b8b;
+    font-size: 15px;
+}
+
+.hero .btn {
+    margin-top: 30px;
+}
+
+.hero-decoration {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* LETTER */
+
+.letter-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 45px;
+    background: #ffffffd9;
+    border: 1px solid white;
+    border-radius: 30px;
+    box-shadow: 0 20px 60px #d88ba522;
+}
+
+.letter-card h3 {
+    font-family: 'Playfair Display',serif;
+    color: var(--pink);
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.letter-card p {
+    font-size: 15px;
+    line-height: 2.1;
+    margin-bottom: 20px;
+    color: #654b5a;
+}
+
+.signature {
+    border-top: 1px dashed #e8b9cb;
+    padding-top: 25px;
+    font-family: 'Playfair Display',serif;
+    font-size: 20px;
+    color: var(--pink);
+    line-height: 1.8;
+}
+
+/* GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px #d88ba522;
+    transition: .4s;
+}
+
+.photo-card:hover {
+    transform: translateY(-10px) rotate(1deg);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 14px;
+    cursor: pointer;
+}
+
+.photo-card h3 {
+    font-family: 'Playfair Display',serif;
+    color: var(--dark);
+    margin: 15px 5px 5px;
+}
+
+.photo-card p {
+    color: #9a8290;
+    font-size: 12px;
+    margin: 0 5px 10px;
+}
+
+/* WISHES */
+
+.wishes {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.wish-card {
+    background: #ffffffc9;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 25px;
+    border: 1px solid white;
+    box-shadow: 0 12px 35px #d88ba522;
+    transition: .3s;
+}
+
+.wish-card:hover {
+    transform: translateY(-8px);
+}
+
+.wish-card .emoji {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.wish-card h3 {
+    font-family: 'Playfair Display',serif;
+    color: var(--dark);
+    margin-bottom: 10px;
+}
+
+.wish-card p {
+    color: #967b8b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* GIFT */
+
+.gift-area {
+    text-align: center;
+    background: #ffffffbd;
+    padding: 60px 20px;
+    border-radius: 35px;
+    box-shadow: 0 20px 60px #d88ba522;
+}
+
+.gift {
+    display: inline-block;
+    font-size: 100px;
+    cursor: pointer;
+    animation: bounce 2s infinite;
+    margin: 20px;
+}
+
+@keyframes bounce {
+    50% { transform: translateY(-15px) rotate(5deg); }
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: #422337bb;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 200;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    max-width: 450px;
+    width: 100%;
+    background: white;
+    padding: 40px 25px;
+    border-radius: 30px;
+    text-align: center;
+    animation: pop .4s;
+}
+
+@keyframes pop {
+    from { transform: scale(.5); }
+    to { transform: scale(1); }
+}
+
+.modal-content h2 {
+    font-family: 'Playfair Display',serif;
+    color: var(--pink);
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.modal-content p {
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+/* MUSIC */
+
+.music-player {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 150;
+    background: white;
+    padding: 12px 18px;
+    border-radius: 40px;
+    box-shadow: 0 5px 25px #d88ba544;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.music-player button {
+    border: none;
+    background: #ffe4ee;
+    color: var(--dark);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.music-player span {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--dark);
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    z-index: 2;
+    animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 55px 20px 100px;
+    color: #967b8b;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media(max-width:750px) {
+    nav {
+        padding: 12px 17px;
+    }
+
+    nav a {
+        display: none;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .wishes {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-card img {
+        height: 280px;
+    }
+
+    .letter-card {
+        padding: 25px;
+    }
+}
+
+@media(max-width:480px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-card img {
+        height: 400px;
+    }
+
+    .hero-card {
+        padding: 45px 20px;
+    }
+
+    .music-player {
+        right: 10px;
+        bottom: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="logo">For Harini ♡</div>
+    <div>
+        <a href="#letter">Letter</a>
+        <a href="#memories">Memories</a>
+        <a href="#surprise">Surprise</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-card">
+
+            <span class="tag">✨ A Special Day ✨</span>
+
+            <div class="hero-decoration">🌷 💗 🌷</div>
+
+            <h1>
+                Happy Birthday,<br>
+                <em>Thangoo!</em>
+            </h1>
+
+            <p>
+                From 1st standard classmates to lifetime best friends,
+                and now family forever! 🥹❤️
+
+                Today is all about celebrating you,
+                my beautiful Uyire Nanbi.
+            </p>
+
+            <a href="#letter" class="btn">
+                Open Your Letter 💌
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- LETTER -->
+
+<section id="letter">
+    <div class="container">
+
+        <div class="heading">
+            <span>A MESSAGE FROM MY HEART</span>
+            <h2>My Uyire Nanbi 💌</h2>
+            <p>A little letter filled with years of memories.</p>
+        </div>
+
+        <div class="letter-card">
+
+            <h3>❤️😘 Happy Birthday En Uyire Nanbi Harini! 😘❤️</h3>
+
+            <p>
+            1st standard la school join pannappo aarambicha namma friendship,
+            inniku varaikum continue aagumnu appove therinjirundha,
+            andha chinna vayasileye unna innum strong ah hold pannirupen di! 🥹❤️
+            1st standard la irundhu 4th standard varaikum ore school,
+            ore class nu onna irundhom. Apram nee school change pannita,
+            aana 7th standard varaikum namma contact la irundhom.
+            Apram naanum school change pannadhunaala konjam konjama contact illama poitom.
+            </p>
+
+            <p>
+            Aana namma friendship ah time um distance um pirikka mudiyalanu
+            prove pannadhu andha oru naal! Almost 5–6 years kalichu,
+            nee namma old school mate kitta en number vaangi enakku call pannadha
+            andha moment en life la marakka mudiyadha oru happiest moment di! 🥺❤️
+            Andha unexpected call la irundhu thirumba aarambicha namma friendship,
+            inniku ivlo beautiful ah irukku.
+            </p>
+
+            <p>
+            En life la sila kashtamana situations irundhappo un veetla vandhu
+            stay pannina andha days, anga irundhu namma 1st PUC college life
+            varaikum share pannina memories, ellame enakku romba special.
+            Nee enakku just best friend mattum illa di,
+            enoda family, enoda uyire nanbi! ❤️🫂
+            </p>
+
+            <p>
+            Innum oru beautiful thing enna theriyuma?
+            En best friend ah irundha nee, inniku en family member ahvum maarita.
+            En anna va love panni marriage pannitu,
+            ippo rendu azhagana kutty princess ku amma va irukka! 👨‍👩‍👧‍👧❤️
+            Ungala ipdi happy ah paakumbodhu enakku romba romba sandhoshama irukku.
+            Un life la nee aasapatta happiness ellame kidaichirukku nu namburen. 🥹💕
+            </p>
+
+            <p>
+            Life la nee evlo busy aanaalum, namma relationship mattum
+            eppovum ipdiye irukanum. Un happiness la first ah celebrate panna
+            naan iruppen, un sadness la unakku support ah nikka naan iruppen.
+            Nee sirikkumbodhu un kooda sirikka, nee azhumbodhu un kannira thodaikka,
+            unakku eppa enna thevai naalum un pakkathula oru friend ah illa,
+            un family ah naan eppovum iruppen di! ❤️🫂
+            </p>
+
+            <p>
+            Namma friendship ku age limit um illa, distance um illa, end um illa.
+            School days la start aana indha bond, namma old age varaikum
+            ippadiye continue aaganum. Un husband, un rendu kutty princess kooda
+            nee eppovum happy ah, healthy ah, peaceful ah irukanum.
+            Ungaloda family la eppovum love, laughter, happiness mattum dhaan
+            irukanum. 🧿❤️
+            </p>
+
+            <p>
+            Once again, Happy Birthday en chellame!!🫂🥰😘
+            Nee en life la irukkuradhu enakku kidaicha biggest blessing di.
+            Unna en best friend nu sollradhai vida,
+            en uyire nanbi nu sollradhudhaan correct!
+            </p>
+
+            <p>
+            Love you loats di thangameyyy❤️😘💋
+            </p>
+
+            <div class="signature">
+                From 1st standard classmates to lifetime best friends,
+                and now family forever! 🥹❤️🫂
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PHOTO GALLERY -->
+
+<section id="memories">
+
+    <div class="container">
+
+        <div class="heading">
+            <span>OUR BEAUTIFUL MEMORIES</span>
+            <h2>Precious Moments 📸</h2>
+            <p>Every picture has a story, every memory has you.</p>
+        </div>
+
+        <div class="gallery">
+
+            <div class="photo-card">
+                <img src="C:\Users\darsh\Downloads\Harini_1.jpeg" alt="Our friendship memory">
+                <h3>Our First picture together after 6 years</h3>
+                <p>Some moments stay forever.</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="C:\Users\darsh\Downloads\Harini_2.jpeg" alt="Beautiful memories">
+                <h3>Endless Love 💗</h3>
+                <p>Two friends, countless memories.</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="C:\Users\darsh\Downloads\Harini_3.jpeg" alt="Our fun memories">
+                <h3>Crazy Together 😜</h3>
+                <p>Our craziness is our speciality.</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="C:\Users\darsh\Downloads\Harini_4.jpeg" alt="Our adventures">
+                <h3>Beautiful Adventures 🌸</h3>
+                <p>Every journey is special with you.</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="C:\Users\darsh\Downloads\Harini_5.jpeg" alt="Our friendship">
+                <h3>Forever Memories 🥹</h3>
+                <p>From school days to forever.</p>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- BIRTHDAY WISHES -->
+
+<section>
+    <div class="container">
+
+        <div class="heading">
+            <span>MY WISHES FOR YOU</span>
+            <h2>Always Keep Smiling 🌷</h2>
+        </div>
+
+        <div class="wishes">
+
+            <div class="wish-card">
+                <div class="emoji">🧿</div>
+                <h3>Endless Happiness</h3>
+                <p>
+                    May your life always be filled with happiness,
+                    love, health and beautiful moments.
+                </p>
+            </div>
+
+            <div class="wish-card">
+                <div class="emoji">👨‍👩‍👧‍👧</div>
+                <h3>Beautiful Family</h3>
+                <p>
+                    May your beautiful family always be blessed
+                    with love, peace and laughter.
+                </p>
+            </div>
+
+            <div class="wish-card">
+                <div class="emoji">🫂</div>
+                <h3>Forever Friendship</h3>
+                <p>
+                    No matter what happens in life,
+                    our friendship will remain forever.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SURPRISE -->
+
+<section id="surprise">
+    <div class="container">
+
+        <div class="gift-area">
+
+            <div class="heading">
+                <span>A LITTLE SURPRISE</span>
+                <h2>Something Special For You 🎁</h2>
+                <p>Tap the gift to open your birthday surprise!</p>
+            </div>
+
+            <div class="gift" onclick="openGift()">
+                🎁
+            </div>
+
+            <br>
+
+            <button class="btn" onclick="openGift()">
+                Unwrap Your Gift ✨
+            </button>
+
+        </div>
+    </div>
+</section>
+
+<!-- GIFT POPUP -->
+
+<div class="modal" id="giftModal">
+
+    <div class="modal-content">
+
+        <div style="font-size:60px">🎉🎂💗</div>
+
+        <h2>Surprise Harini!</h2>
+
+        <p>
+            To my forever bestie❤️😘
+
+From childhood memories to lifetime memories… no distance can ever change our bond. Love you soo much thangamey🫂😘💗✨ eppovum unkuda unoda pattuma nanu irupen dii mentaleyyy😘😘🫂 Miss you so much paithiyakari🫂😅 unkuda illa unoda sila happiness moments la nanu ila🙂🙂ana unna marandhutanu nenaikadha thangameyy🫂🫂You're not just my best friend, you're my family! 🥹❤️
+
+Keep smiling, keep shining and stay happy forever!
+
+Love you always, my uyireeyy 💋🫂
+        </p>
+
+        <button class="btn" onclick="closeGift()">
+            Love You Too! 💕
+        </button>
+
+    </div>
+
+</div>
+
+<!-- MUSIC PLAYER -->
+
+<div class="music-player">
+
+    <button onclick="toggleMusic()" id="musicButton">
+        ▶
+    </button>
+
+    <span>Birthday Music ♫</span>
+
+</div>
+
+<audio id="birthdayMusic" loop>
+    <source src="birthday-music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>Made with ❤️ especially for Harini</p>
+    <br>
+    <p>1st Standard to Forever. ♾️</p>
+</footer>
+
+<script>
+
+// BACKGROUND MUSIC
+
+const music = document.getElementById("birthdayMusic");
+const musicButton = document.getElementById("musicButton");
+
+function toggleMusic() {
+
+    if (music.paused) {
+
+        music.play().then(() => {
+            musicButton.innerHTML = "Ⅱ";
+        }).catch(() => {
+            alert("Please add birthday-music.mp3 to the website folder.");
+        });
+
+    } else {
+
+        music.pause();
+        musicButton.innerHTML = "▶";
+
+    }
+}
+
+// GIFT POPUP
+
+function openGift() {
+
+    document.getElementById("giftModal")
+        .classList.add("active");
+
+    celebrate();
+
+}
+
+function closeGift() {
+
+    document.getElementById("giftModal")
+        .classList.remove("active");
+
+}
+
+// CLOSE MODAL WHEN CLICKING OUTSIDE
+
+document.getElementById("giftModal")
+.addEventListener("click", function(e) {
+
+    if (e.target === this) {
+        closeGift();
+    }
+
+});
+
+// FLOATING HEARTS
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    const symbols = ["❤️","💗","💕","🌸","✨","♡"];
+
+    heart.innerHTML = symbols[
+        Math.floor(Math.random() * symbols.length)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (15 + Math.random() * 20) + "px";
+
+    heart.style.animationDuration =
+        (6 + Math.random() * 7) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 13000);
+
+}
+
+setInterval(createHeart, 700);
+
+// CONFETTI CELEBRATION
+
+function celebrate() {
+
+    const colors = [
+        "#ff6b98",
+        "#ffc0d5",
+        "#e6a8e8",
+        "#ffd98c"
+    ];
+
+    for (let i = 0; i < 100; i++) {
+
+        const confetti = document.createElement("div");
+
+        confetti.innerHTML = "✦";
+
+        confetti.style.position = "fixed";
+        confetti.style.left = Math.random() * 100 + "vw";
+        confetti.style.top = "-20px";
+        confetti.style.fontSize =
+            (10 + Math.random() * 20) + "px";
+
+        confetti.style.color =
+            colors[Math.floor(Math.random() * colors.length)];
+
+        confetti.style.zIndex = "300";
+        confetti.style.pointerEvents = "none";
+
+        document.body.appendChild(confetti);
+
+        const duration = 2000 + Math.random() * 3000;
+
+        confetti.animate([
+            { transform: "translateY(0) rotate(0deg)", opacity: 1 },
+            {
+                transform: `translateY(${innerHeight + 100}px) rotate(700deg)`,
+                opacity: 0
+            }
+        ], {
+            duration: duration,
+            easing: "ease-in"
+        });
+
+        setTimeout(() => confetti.remove(), duration);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
